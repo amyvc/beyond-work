@@ -1,7 +1,7 @@
 const menu=document.querySelector('.menu-toggle');
 const nav=document.querySelector('#navigation');
 if(menu&&nav){
- const mobile=window.matchMedia('(max-width:850px)');
+ const mobile=window.matchMedia('(max-width:700px)');
  function sync(){menu.hidden=!mobile.matches;nav.hidden=mobile.matches;menu.setAttribute('aria-expanded',String(!nav.hidden));}
  sync();mobile.addEventListener('change',sync);
  menu.addEventListener('click',()=>{nav.hidden=!nav.hidden;menu.setAttribute('aria-expanded',String(!nav.hidden));});

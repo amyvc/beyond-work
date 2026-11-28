@@ -92,7 +92,7 @@ h3{font-size:clamp(21px,2.2vw,27px);color:var(--gold);margin:8px 0}
 .contact-copy-fallback:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media(hover:hover){.travel-stats>div:hover{background:var(--forest)}.volunteer-bento .volunteer-item{transition:border-color .2s,box-shadow .2s}.volunteer-bento .volunteer-item:hover{border-color:var(--gold);box-shadow:0 8px 22px #70532e10}.post-card:hover{border-color:var(--gold);transform:translateY(-2px)}}
 @media(prefers-reduced-motion:no-preference){.story-pending{opacity:0;transform:translateY(20px)}.story-revealed{animation:beyond-reveal 680ms cubic-bezier(.22,.61,.36,1) var(--story-delay,0ms) both}@keyframes beyond-reveal{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}.story-pending:focus-within{opacity:1;transform:none}}
-@media(max-width:850px){.nav-wrap{flex-wrap:wrap;padding-block:16px;min-height:0}.brand{margin-right:auto}nav{width:100%;flex-direction:column;gap:12px}.container,.nav-wrap{padding-inline:24px}}
+@media(max-width:700px){.nav-wrap{flex-wrap:wrap;padding-block:16px;min-height:0}.brand{margin-right:auto}nav{width:100%;flex-direction:column;gap:12px}.container,.nav-wrap{padding-inline:24px}}
 @media(max-width:700px){.page{padding-block:40px 64px}.post-list{grid-template-columns:1fr}.beyond-section{padding-top:24px;margin-top:32px}.travel-intro{columns:1}.volunteer-grid,.volunteer-featured{grid-template-columns:1fr}.volunteer-metrics{grid-template-columns:repeat(2,minmax(0,1fr));border-left:0;border-top:1px solid var(--line);padding:16px 0 0}.activity-grid .volunteer-item{padding:0 0 16px}.activity-grid .volunteer-item+.volunteer-item{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}.travel-stats>div{padding-inline:4px}}
 @media(max-width:380px){.contact-email{gap:8px;padding:12px}.contact-copy-control{gap:6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
@@ -104,11 +104,11 @@ h3{font-size:clamp(21px,2.2vw,27px);color:var(--gold);margin:8px 0}
 .theme-toggle .theme-sun{display:none}
 :root[data-theme="dark"] .theme-toggle .theme-sun{display:block}
 :root[data-theme="dark"] .theme-toggle .theme-moon{display:none}
-@media(max-width:850px){.nav-wrap{gap:12px}.theme-toggle{order:1}.menu-toggle{order:2}nav{order:3}}
+@media(max-width:700px){.nav-wrap{gap:12px}.theme-toggle{order:1}.menu-toggle{order:2}nav{order:3}}
 
 /* Personal homepage: monogram and portrait */
 .brand{display:flex;align-items:center;gap:10px}
 .brand img{display:block;width:42px;height:42px;object-fit:cover;border-radius:50%;flex-shrink:0}
 .personal-hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center;gap:48px}
-.personal-portrait{display:block;width:100%;max-width:360px;aspect-ratio:3/4;object-fit:cover;border-radius:8px;justify-self:end}
+.personal-portrait{display:block;width:100%;max-width:360px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:8px;justify-self:end}
 @media(max-width:700px){.personal-hero{grid-template-columns:1fr;gap:24px}.personal-portrait{justify-self:center;max-width:280px}}
