@@ -112,3 +112,128 @@ h3{font-size:clamp(21px,2.2vw,27px);color:var(--gold);margin:8px 0}
 .personal-hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center;gap:48px}
 .personal-portrait{display:block;width:100%;max-width:360px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:8px;justify-self:end}
 @media(max-width:700px){.personal-hero{grid-template-columns:1fr;gap:24px}.personal-portrait{justify-self:center;max-width:280px}}
+
+/* Article sharing */
+.article-share {
+  margin: 3rem 0 2rem;
+  padding: 2rem 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+  text-align: center;
+}
+
+.share-thanks {
+  font-size: 0.95rem;
+  font-style: italic;
+  opacity: 0.75;
+  margin-bottom: 0.75rem;
+}
+
+.article-share .share-heading {
+  font-family: inherit;
+  font-size: 1.15rem;
+  font-weight: 500;
+  margin: 0 0 1.25rem;
+}
+
+.share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.share-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.6rem 1rem;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font-family: inherit;
+  font-size: 0.85rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.share-button:hover {
+  background: rgba(128, 128, 128, 0.1);
+}
+
+.share-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+
+.share-button[hidden] {
+  display: none;
+}
+
+.share-status {
+  min-height: 1.2rem;
+  margin: 0.75rem 0 0;
+  font-size: 0.8rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 480px) {
+  .article-share {
+    margin-top: 2rem;
+    padding: 1.5rem 0;
+  }
+
+  .share-actions {
+    gap: 0.5rem;
+  }
+
+  .share-button {
+    padding: 0.5rem 0.85rem;
+  }
+}
+/* Article sharing refinements */
+
+.article-share {
+  margin: 2rem 0 1.5rem;
+  padding: 1.5rem 0;
+}
+
+.share-button {
+  box-sizing: border-box;
+  min-width: 105px;
+  min-height: 44px;
+  padding: 0.55rem 1.25rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease,
+              color 0.2s ease;
+}
+
+.share-button:hover {
+  border-color: #b08a55;
+  color: #966c36;
+  background: rgba(176, 138, 85, 0.08);
+}
+
+[data-theme="dark"] .share-button:hover {
+  border-color: #c9a675;
+  color: #c9a675;
+}
+
+.share-status:empty {
+  margin: 0;
+  min-height: 0;
+}
+
+@media (max-width: 480px) {
+  .share-button {
+    min-width: 95px;
+    padding: 0.55rem 0.85rem;
+  }
+}
